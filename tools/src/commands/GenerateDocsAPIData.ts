@@ -30,6 +30,7 @@ const uiPackagesMapping: Record<string, CommandAdditionalParams> = {
   'expo-ui/community/picker': ['community/picker/index.tsx', 'expo-ui'],
   'expo-ui/community/segmented-control': ['community/segmented-control/index.tsx', 'expo-ui'],
   'expo-ui/community/slider': ['community/slider/index.tsx', 'expo-ui'],
+  'expo-ui/community/pager-view': ['community/pager-view/index.tsx', 'expo-ui'],
 
   // Swift UI
   'expo-ui/swift-ui/accessorywidgetbackground': [
